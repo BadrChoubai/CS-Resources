@@ -1,8 +1,8 @@
 # CS Resources
 
-A curated list of learning resources covering a range of topics, including programming
-fundamentals, system design, databases, and opportunities to engage with local
-tech communities.
+Learning resources for CS students at MSU Denver: where to start with programming,
+books and podcasts worth your time, and where to meet other developers on campus
+and around the Front Range.
 
 **Sections**:
 
