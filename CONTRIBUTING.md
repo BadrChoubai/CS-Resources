@@ -50,7 +50,8 @@ The site will be available at `http://localhost:4000/CS-Resources/` (the path ma
 │   └── index.md                     # Served at /roadrunner-connect/
 ├── assets/                          # Static assets (images, CSS)
 ├── Gemfile                          # Ruby dependencies
-└── CONTRIBUTING.md                  # This file
+├── CONTRIBUTING.md                  # This file
+└── LICENSE                          # CC BY 4.0
 ```
 
 ---
