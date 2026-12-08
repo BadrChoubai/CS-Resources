@@ -104,9 +104,13 @@ The explicit permalink is required because Jekyll would otherwise resolve `index
 
 ### Editing the Layout
 
-The layout lives in `_layouts/default.html`. It uses [Pico CSS](https://picocss.com/) for styling. When editing the layout:
+The layout lives in `_layouts/default.html` and the site header in `_includes/nav.html`. All styling is in `assets/css/site.css`, with no CSS framework or CDN. Light and dark colours are CSS variables at the top of that file. When editing the layout:
 
-- Keep the `<main class="container" id="content">` structure intact — the skip link targets `#content`
+- Keep `id="content"` on `<main>` — the skip link targets it
+- The stylesheet styles Markdown by its shape, so keep these patterns in `README.md`:
+  - A paragraph that is only bold text (`**Category**`) renders as a small category label
+  - A list of `#anchor` links renders as the row of section buttons
+  - Numbered list items that start with bold text render as numbered steps
 - Reusable partials go in `_includes/` and can be pulled in with `{% include filename.html %}`
 
 ---

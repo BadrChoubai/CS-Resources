@@ -1,14 +1,8 @@
-<nav aria-label="breadcrumb">
+<nav class="site-nav" aria-label="Site">
+  <a class="site-title" href="{{ site.baseurl }}/">{{ site.title }}</a>
   <ul>
-    <li><a href="{{ site.baseurl }}/">Home</a></li>
-    {% assign crumbs = page.url | remove_first: "/" | split: "/" %} {% for crumb
-    in crumbs %} {% unless forloop.last %} {% assign crumb_url = "/" | append:
-    crumb | append: "/" %} {% assign crumb_page = site.documents | where: "url",
-    crumb_url | first %}
-    <li>
-      <a href="{{ site.baseurl }}/{{ crumb }}/">{{ crumb_page.title }}</a>
-    </li>
-    {% endunless %} {% endfor %}
-    <li>{{ page.title | default: page.name }}</li>
+    <li><a href="{{ site.baseurl }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>Resources</a></li>
+    <li><a href="{{ site.baseurl }}/roadrunner-connect/"{% if page.url contains "/roadrunner-connect/" %} aria-current="page"{% endif %}>Roadrunner Connect</a></li>
+    <li><a href="https://github.com/BadrChoubai/CS-Resources">GitHub</a></li>
   </ul>
 </nav>

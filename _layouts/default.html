@@ -3,54 +3,33 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
 
     <link rel="icon" type="image/x-icon" href="{{ site.baseurl }}/assets/favicon.ico" />
     <link rel="apple-touch-icon" href="{{ site.baseurl }}/assets/favicon.ico" />
 
     {% seo %}
 
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.red.min.css"
-    />
-
-    <style>
-      body {
-        display: flex;
-        flex-direction: column;
-        min-height: 100vh;
-      }
-
-      main {
-        flex: 1;
-      }
-
-      .skip-link {
-        position: absolute;
-        top: -100%;
-        left: 0;
-      }
-
-      .skip-link:focus {
-        top: 0;
-      }
-    </style>
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/site.css" />
   </head>
   <body>
     <a class="skip-link" href="#content">Skip to main content</a>
-    <header class="container">
-      {% if page.url != "/" %} {% include nav.html %} {% endif %}
+    <header class="site-header">
+      <div class="wrap">{% include nav.html %}</div>
     </header>
-    <main class="container" id="content">{{ content }}</main>
-    <footer class="container">
-      <small>
-        Built by
-        <a href="https://www.badrchoubai.dev">Badr Choubai</a> &mdash; for
-        students at Metropolitan State University of Denver
-        <br />
-        Content licensed under
-        <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
-      </small>
+    <main class="wrap" id="content">{{ content }}</main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Built by
+          <a href="https://www.badrchoubai.dev">Badr Choubai</a> &mdash; for
+          students at Metropolitan State University of Denver
+        </p>
+        <p>
+          Content licensed under
+          <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        </p>
+      </div>
     </footer>
   </body>
 </html>
