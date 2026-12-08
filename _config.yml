@@ -4,6 +4,14 @@ url: "https://badrchoubai.github.io"
 baseurl: "/CS-Resources"
 author: "Badr Choubai"
 
+# Repo files that shouldn't be published with the site.
+exclude:
+  - CONTRIBUTING.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap

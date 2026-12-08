@@ -35,7 +35,7 @@ As the official student organization supporting the Roadrunner Connect app, Road
 
 4. **Installing Packages**
    - [Homebrew](https://docs.brew.sh/Manpage) — The `brew` command, a package manager for macOS.
-   - [Advanced Packaging Tool (APT)](https://ubuntu.com/server/docs/package-management) — The `apt` command, the package manager for Ubuntu.
+   - [Advanced Packaging Tool (APT)](https://ubuntu.com/server/docs/package-management/) — The `apt` command, the package manager for Ubuntu.
    - [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/winget/) — The `winget` command, the package manager built into Windows 10 and 11.
 
 5. **Free Tools for Students**
@@ -94,7 +94,7 @@ As the official student organization supporting the Roadrunner Connect app, Road
 
 **General Meetups**
 
-- [Meet n' Code](https://www.meetup.com/Meet-n-Code/) — A bi-weekly meetup where developers of all skill levels gather to work on projects, ask questions, and socialize.
+- [Meet n' Code](https://www.meetup.com/meet-n-code/) — A bi-weekly meetup where developers of all skill levels gather to work on projects, ask questions, and socialize.
 - [Denver Code & Coffee](https://www.meetup.com/denver-code-coffee/) — A casual meetup for developers to code and connect over coffee.
 - [Develop Happy Hour](https://www.meetup.com/develop-happy-hour/) — A monthly happy hour for tech professionals to network and connect in a relaxed, social setting.
 
@@ -112,4 +112,4 @@ As the official student organization supporting the Roadrunner Connect app, Road
 **Cybersecurity**
 
 - [Cloud Security Alliance: Denver Chapter](https://www.meetup.com/denver-cloud-security-alliance-meetup/) — A local chapter of the global CSA, dedicated to raising awareness and defining best practices for secure cloud computing.
-- [Boulder OWASP Chapter](https://owasp.org/www-chapter-boulder/) — Monthly discussions and presentations on application security topics, part of the global OWASP community working to improve software security.
+- [Boulder OWASP Chapter](https://owasp.org/chapters/boulder) — Monthly discussions and presentations on application security topics, part of the global OWASP community working to improve software security.
