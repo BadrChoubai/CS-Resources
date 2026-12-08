@@ -1,12 +1,13 @@
 # CS Resources
 
 Learning resources for CS students at MSU Denver: where to start with programming,
-books and podcasts worth your time, and where to meet other developers on campus
+where to go next, books and podcasts worth your time, and where to meet other developers on campus
 and around the Front Range.
 
 **Sections**:
 
 - [Getting Started with Programming](#getting-started-with-programming)
+- [Going Further](#going-further)
 - [Recommended Books](#recommended-books)
 - [Recommended Podcasts](#recommended-podcasts)
 - [Community](#community)
@@ -45,6 +46,19 @@ and around the Front Range.
 
 6. **Building Your First Project**
    - [Have a Fucking Website](https://www.otherstrangeness.com/2026/03/14/have-a-fucking-website/) — An article urging students to build and own a personal website as one of their first projects.
+
+---
+
+## Going Further
+
+**Computer Science Fundamentals**
+
+- [Teach Yourself Computer Science](https://teachyourselfcs.com/) — A self-study guide to nine core CS subjects, from architecture and algorithms to networking and distributed systems, with a recommended book or video series for each. Written for people who can already program.
+
+**Databases**
+
+- [SQLBolt](https://sqlbolt.com/) — Interactive SQL lessons that each end with an exercise, covering queries, joins, aggregates, and creating and changing tables.
+- [CMU Intro to Database Systems (15-445/645)](https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5) — Lecture recordings from Carnegie Mellon's database systems course (Fall 2025), free on YouTube.
 
 ---
 
@@ -96,11 +110,21 @@ and around the Front Range.
 
 ### On Campus
 
+**STEM Support**
+
+- [Center for Advanced STEM Education](https://www.msudenver.edu/advanced-stem-education/) — MSU Denver's hub for STEM students, offering tutoring, a book-borrowing library, scholarships, research mentor matching, and internship listings.
+- [STEM Tutoring](https://www.msudenver.edu/advanced-stem-education/stem-tutoring/) — Drop-in tutoring in the Science Building and AES Building, no appointment needed, with tutors for computer science courses as well as math, physics, and more.
+
 **Roadrunner Connect Club**
 
 As the official student organization supporting the Roadrunner Connect app, Roadrunner Connect Club offers opportunities for members to participate in app development, lead promotional efforts, organize events like hackathons, and collaborate with campus partners.
 
 [Join them on RoadrunnerLink](https://roadrunnerlink.msudenver.edu/organization/rcc)
+
+### Hackathons
+
+- [Major League Hacking (MLH)](https://www.mlh.com/) — A global developer community that lists student hackathons each season and runs a 12-week remote fellowship with a stipend.
+- [HackCU](https://www.hackcu.org/) — A free, 48-hour hackathon run by students at CU Boulder, open to any student 18 or older.
 
 ### Front Range Meetups
 
