@@ -47,8 +47,7 @@ The site will be available at `http://localhost:4000/CS-Resources/` (the path ma
 │   └── default.html                 # Main layout template
 ├── _includes/                       # Reusable HTML partials
 ├── _roadrunner-connect/             # Collection: Roadrunner Connect Club
-│   ├── index.md                     # Served at /roadrunner-connect/
-│   └── workshop-git.md              # Served at /roadrunner-connect/workshop-git/
+│   └── index.md                     # Served at /roadrunner-connect/
 ├── assets/                          # Static assets (images, CSS)
 ├── Gemfile                          # Ruby dependencies
 └── CONTRIBUTING.md                  # This file
@@ -100,7 +99,7 @@ The explicit permalink is required because Jekyll would otherwise resolve `index
 
 - `output: true` is required — without it Jekyll silently skips rendering the collection entirely
 - Do not add a top-level `layout:` key to `_config.yml` — the layout is already applied globally via `defaults`. A stray top-level `layout:` key is ignored by Jekyll and just causes confusion
-- Links between collection pages should use relative paths (e.g. `./workshop-git/`) rather than absolute paths, as absolute paths can break depending on whether `baseurl` is set
+- Links between collection pages should use relative paths (e.g. `./page-name/`) rather than absolute paths, as absolute paths can break depending on whether `baseurl` is set
 
 ### Editing the Layout
 
