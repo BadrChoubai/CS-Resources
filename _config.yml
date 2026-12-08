@@ -13,8 +13,3 @@ defaults:
       path: ""
     values:
       layout: "default"
-
-collections:
-  roadrunner-connect:
-    output: true
-    permalink: /roadrunner-connect/:name/

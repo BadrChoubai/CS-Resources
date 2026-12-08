@@ -22,10 +22,10 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          # Only external http(s) links: relative links like ./roadrunner-connect/
-          # resolve on the built site, not in the repo. 429 (rate limited) means
-          # the site is up, so it isn't treated as broken. oreilly.com answers
-          # every automated request with 403, so it's skipped.
+          # Only external http(s) links: relative links resolve on the built
+          # site, not in the repo. 429 (rate limited) means the site is up, so
+          # it isn't treated as broken. oreilly.com answers every automated
+          # request with 403, so it's skipped.
           args: >-
             --no-progress
             --scheme https

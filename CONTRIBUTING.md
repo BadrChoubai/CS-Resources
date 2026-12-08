@@ -10,7 +10,7 @@ Thanks for your interest in contributing! This document covers how the project w
 
 Because `README.md` is the site's homepage, changes to it are immediately reflected on the live site after merging to `main`. Keep this in mind when editing.
 
-Additional content is organized into Jekyll collections. Each collection is a top-level folder prefixed with `_` (e.g. `_rcc/`, `_cs1030/`) and must be declared in `_config.yml` to be rendered by Jekyll.
+If the site needs more pages, add them as Jekyll collections (see [Adding a New Collection](#adding-a-new-collection)). Each collection is a top-level folder prefixed with `_` (e.g. `_cs1030/`) and must be declared in `_config.yml` to be rendered by Jekyll.
 
 ---
 
@@ -46,8 +46,6 @@ The site will be available at `http://localhost:4000/CS-Resources/` (the path ma
 ├── _layouts/
 │   └── default.html                 # Main layout template
 ├── _includes/                       # Reusable HTML partials
-├── _roadrunner-connect/             # Collection: Roadrunner Connect Club
-│   └── index.md                     # Served at /roadrunner-connect/
 ├── assets/                          # Static assets (images, CSS)
 ├── Gemfile                          # Ruby dependencies
 ├── CONTRIBUTING.md                  # This file
@@ -60,7 +58,7 @@ The site will be available at `http://localhost:4000/CS-Resources/` (the path ma
 
 ### Editing Content
 
-The homepage content lives in `README.md`; other pages live in collections (see below). When editing `README.md`:
+The site is a single page: its content lives in `README.md`. When editing `README.md`:
 
 - Keep the list-based format for resources — avoid adding tables as they don't render well on mobile
 - Follow the existing structure: a bold category heading (`**Category**`) above a list of resources
@@ -75,9 +73,6 @@ Collections are used for topic-specific content like course notes or workshop wr
 
 ```yaml
 collections:
-  roadrunner-connect:
-    output: true
-    permalink: /roadrunner-connect/:name/
   cs1030:
     output: true
     permalink: /cs1030/:name/
