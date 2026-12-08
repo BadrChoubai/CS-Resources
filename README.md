@@ -24,36 +24,37 @@ As the official student organization supporting the Roadrunner Connect app, Road
 ## Getting Started with Programming
 
 1. **Introductory CS Courses**
-   - [Harvard CS50](https://www.edx.org/cs50) - A well-known, beginner-friendly course covering computer science fundamentals.
-   - [The Missing Semester of Your CS Education (MIT)](https://missing.csail.mit.edu) - A course on essential developer tools not typically covered in traditional CS curriculums.
+   - [Harvard CS50](https://www.edx.org/cs50) — A well-known, beginner-friendly course covering computer science fundamentals.
+   - [The Missing Semester of Your CS Education (MIT)](https://missing.csail.mit.edu) — A course on essential developer tools not typically covered in traditional CS curriculums.
 
 2. **Version Control**
-   - [Git Documentation](https://git-scm.com/docs) - Official documentation to learn Git, a crucial tool for version control in software development.
-   - [Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github) - A Coursera course that provides a comprehensive guide to Git and GitHub, part of the Google IT Automation with Python series.
+   - [Git Documentation](https://git-scm.com/docs) — Official documentation to learn Git, a crucial tool for version control in software development.
+   - [Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github) — A Coursera course that provides a comprehensive guide to Git and GitHub, part of the Google IT Automation with Python series.
 
 3. **Understanding System Variables**
-   - `$PATH` or `%PATH%` variable: [Wikipedia Article](<https://en.wikipedia.org/wiki/PATH_(variable)>)
+   - [PATH (variable)](<https://en.wikipedia.org/wiki/PATH_(variable)>) — Wikipedia article on the `$PATH` (macOS/Linux) or `%PATH%` (Windows) environment variable.
 
 4. **Installing Packages**
-   - MacOS: [Homebrew](https://docs.brew.sh/Manpage) - `brew` command
-   - Ubuntu: [Advanced Packaging Tool (APT)](https://ubuntu.com/server/docs/package-management) - `apt` command
+   - [Homebrew](https://docs.brew.sh/Manpage) — The `brew` command, a package manager for macOS.
+   - [Advanced Packaging Tool (APT)](https://ubuntu.com/server/docs/package-management) — The `apt` command, the package manager for Ubuntu.
+   - [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/winget/) — The `winget` command, the package manager built into Windows 10 and 11.
 
 5. **Free Tools for Students**
-   - [GitHub Student Developer Pack](https://education.github.com/pack) - Free access to
+   - [GitHub Student Developer Pack](https://education.github.com/pack) — Free access to
      developer tools, cloud credits, and services from GitHub and its partners.
-   - [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) - Free access
+   - [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) — Free access
      to all JetBrains IDEs (IntelliJ, GoLand, PyCharm, etc.) while you're a student.
-   - [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) - Free
+   - [Microsoft Azure for Students](https://azure.microsoft.com/en-us/free/students/) — Free
      Azure credits and services, no credit card required.
-   - [AWS Educate](https://aws.amazon.com/education/awseducate/) - AWS credits and
+   - [AWS Educate](https://aws.amazon.com/education/awseducate/) — AWS credits and
      cloud learning paths for students.
 
 6. **Learning Your First Programming Language**
-   - Exercism.org: [https://exercism.org/](https://exercism.org/) - An independent, community-funded platform for learning to write code in several languages.
-   - Developer Roadmaps: [https://roadmap.sh/](https://roadmap.sh/) - Community-driven developer roadmaps to help guide your learning.
+   - [Exercism](https://exercism.org/) — An independent, community-funded platform for learning to write code in several languages.
+   - [Developer Roadmaps](https://roadmap.sh/) — Community-driven developer roadmaps to help guide your learning.
 
 7. **Building Your First Project**
-   - [Have a Fucking Website](https://www.otherstrangeness.com/2026/03/14/have-a-fucking-website/) - An article urging students to build and own a personal website as one of their first projects.
+   - [Have a Fucking Website](https://www.otherstrangeness.com/2026/03/14/have-a-fucking-website/) — An article urging students to build and own a personal website as one of their first projects.
 
 ---
 
