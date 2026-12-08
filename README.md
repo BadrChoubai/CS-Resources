@@ -78,7 +78,7 @@ As the official student organization supporting the Roadrunner Connect app, Road
 **Programming Languages & Software Development**
 
 - [Go Time](https://changelog.com/gotime) — Dedicated to the Go programming language, covering its ecosystem, best practices, performance, and new developments.
-- [Software Engineering Daily](https://softwareengineeringdaily.com/category/all-episodes/exclusive-content/Podcast/) — Daily coverage of software engineering topics from cloud infrastructure to machine learning, with in-depth interviews from industry experts.
+- [Software Engineering Daily](https://softwareengineeringdaily.com/) — Daily coverage of software engineering topics from cloud infrastructure to machine learning, with in-depth interviews from industry experts.
 
 **Technology, Systems, and Innovation**
 
