@@ -1,5 +1,7 @@
-# Checks every external link in the Markdown files once a month and opens
-# an issue listing any that are broken.
+# Checks every external link in the Markdown files once a month. Broken links
+# are listed in a single "broken-links" issue: it's opened on the first failure,
+# updated on later failures while it's still open, and closed once every link
+# passes again.
 name: Check links
 
 on:
@@ -38,10 +40,31 @@ jobs:
             './**/*.md'
           fail: false
 
-      - name: Open issue for broken links
+      - name: Find open broken-links issue
+        id: issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --label broken-links \
+            --state open --limit 1 --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      # With no issue number this opens a new issue; with one it replaces
+      # that issue's body with this month's report.
+      - name: Open or update issue for broken links
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v6
         with:
           title: Broken links found
           content-filepath: ./lychee/out.md
           labels: broken-links
+          issue-number: ${{ steps.issue.outputs.number }}
+
+      - name: Close issue once all links pass
+        if: steps.lychee.outputs.exit_code == 0 && steps.issue.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ steps.issue.outputs.number }}
+        run: |
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" \
+            --comment "All links passed in the latest check."
