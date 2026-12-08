@@ -55,6 +55,13 @@ and around the Front Range.
 
 - [Teach Yourself Computer Science](https://teachyourselfcs.com/) — A self-study guide to nine core CS subjects, from architecture and algorithms to networking and distributed systems, with a recommended book or video series for each. Written for people who can already program.
 
+**System Design**
+
+- [The System Design Primer](https://github.com/donnemartin/system-design-primer) — A free guide to designing large-scale systems, covering load balancing, caching, databases, and consistency, with practice problems, worked solutions, and Anki flashcards.
+- [MIT 6.5840: Distributed Systems](https://pdos.csail.mit.edu/6.824/) — MIT's course on building distributed systems, focused on fault tolerance, replication, and consistency. The course site has readings, past exams, and programming labs, including implementing Raft.
+
+Pair these with *Designing Data-Intensive Applications* under Recommended Books.
+
 **Databases**
 
 - [SQLBolt](https://sqlbolt.com/) — Interactive SQL lessons that each end with an exercise, covering queries, joins, aggregates, and creating and changing tables.
