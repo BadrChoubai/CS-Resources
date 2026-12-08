@@ -49,7 +49,10 @@ The site will be available at `http://localhost:4000/CS-Resources/` (the path ma
 ├── assets/                          # Static assets (images, CSS)
 ├── Gemfile                          # Ruby dependencies
 ├── CONTRIBUTING.md                  # This file
-└── LICENSE                          # CC BY 4.0
+├── LICENSE                          # CC BY 4.0
+└── .github/workflows/
+    ├── jekyll-gh-pages.yml          # Builds and deploys the site on push to main
+    └── links.yml                    # Monthly link check (see below)
 ```
 
 ---
@@ -58,11 +61,24 @@ The site will be available at `http://localhost:4000/CS-Resources/` (the path ma
 
 ### Editing Content
 
-The site is a single page: its content lives in `README.md`. When editing `README.md`:
+The site is a single page: its content lives in `README.md`. It's organized into these sections:
+
+- **Getting Started with Programming** — numbered steps for a beginner, in the order they'd take them. Add a resource under the step it fits; only add a new step for a genuinely new stage.
+- **Going Further** — what to study once someone can program, grouped by topic (e.g. System Design, Databases).
+- **Recommended Books** and **Recommended Podcasts** — grouped by topic.
+- **Community** — split into `###` subsections: **On Campus** (MSU Denver resources and student organizations), **Hackathons**, and **Front Range Meetups** (grouped by topic).
+
+When editing `README.md`:
 
 - Keep the list-based format for resources — avoid adding tables as they don't render well on mobile
-- Follow the existing structure: a bold category heading (`**Category**`) above a list of resources
+- Group resources under a bold category label on its own line (`**Category**`), followed by a blank line and the list
 - Each resource should follow the pattern: `[Title](url) — Brief description.` (book titles are bold: `[**Title**](url)`)
+- Leave details that go stale out of descriptions, such as event dates, opening hours, prices and names of current staff
+- If you add a new `##` section, put a `---` divider before it and add it to the **Sections** list at the top of the page
+
+### Link Checking
+
+`.github/workflows/links.yml` checks every external link in the Markdown files on the 1st of each month, and can also be run by hand from the Actions tab. If any links are broken, it opens (or updates) a single issue labelled `broken-links`, and closes that issue once every link passes again.
 
 ### Adding a New Collection
 
