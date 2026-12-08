@@ -1,15 +1,37 @@
-/* CS Resources: site styles. No framework; light and dark follow the OS. */
+/* CS Resources: site styles. No framework; light and dark follow the OS.
+ *
+ * Every colour is from the MSU Denver brand palette (Brand Central, 2025).
+ * The only exceptions are the two --surface tints, which are Light Gray and
+ * Charcoal blended into the background for code and button backgrounds.
+ */
 
 :root {
   color-scheme: light dark;
 
-  --bg: #fcfcfb;
-  --surface: #f2f1ee;
-  --text: #1b1b1f;
-  --muted: #57565c;
-  --border: #e2e0dc;
-  --accent: #b42318;
-  --accent-soft: rgb(180 35 24 / 0.1);
+  /* Primary */
+  --msu-navy: #002e57;
+  --msu-red: #d11242;
+  --msu-charcoal: #54565a;
+  --msu-white: #ffffff;
+  /* Secondary */
+  --msu-medium-blue: #005fa7;
+  --msu-dark-red: #831528;
+  --msu-black: #000000;
+  /* Accent */
+  --msu-retro-blue: #65b5e4;
+  --msu-accent-red: #e50c2b;
+  --msu-light-gray: #cbd1d5;
+
+  --bg: var(--msu-white);
+  --surface: color-mix(in srgb, var(--msu-light-gray) 30%, var(--msu-white));
+  --text: var(--msu-black);
+  --heading: var(--msu-navy);
+  --muted: var(--msu-charcoal);
+  --border: var(--msu-light-gray);
+  --link: var(--msu-navy);
+  --link-hover: var(--msu-medium-blue);
+  --accent: var(--msu-red);
+  --pill: var(--surface);
 
   --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
   --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Menlo, Consolas, monospace;
@@ -19,13 +41,16 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #161618;
-    --surface: #222226;
-    --text: #e9e8e5;
-    --muted: #a8a6a1;
-    --border: #34343a;
-    --accent: #ff8070;
-    --accent-soft: rgb(255 128 112 / 0.14);
+    --bg: var(--msu-black);
+    --surface: color-mix(in srgb, var(--msu-charcoal) 45%, var(--msu-black));
+    --text: var(--msu-white);
+    --heading: var(--msu-white);
+    --muted: var(--msu-light-gray);
+    --border: var(--msu-charcoal);
+    --link: var(--msu-retro-blue);
+    --link-hover: var(--msu-white);
+    --accent: var(--msu-accent-red);
+    --pill: var(--surface);
   }
 }
 
@@ -75,7 +100,7 @@ main {
 /* ---------- Links & focus ---------- */
 
 a {
-  color: var(--accent);
+  color: var(--link);
   text-decoration-line: underline;
   text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
   text-decoration-thickness: 0.08em;
@@ -84,6 +109,7 @@ a {
 }
 
 a:hover {
+  color: var(--link-hover);
   text-decoration-color: currentColor;
 }
 
@@ -111,7 +137,12 @@ a:hover {
 /* ---------- Header ---------- */
 
 .site-header {
-  border-bottom: 1px solid var(--border);
+  background: var(--msu-navy);
+  border-bottom: 4px solid var(--msu-red);
+}
+
+.site-header :focus-visible {
+  outline-color: var(--msu-white);
 }
 
 .site-nav {
@@ -124,10 +155,14 @@ a:hover {
 }
 
 .site-title {
-  color: var(--text);
+  color: var(--msu-white);
   font-weight: 700;
   letter-spacing: -0.01em;
   text-decoration: none;
+}
+
+.site-title:hover {
+  color: var(--msu-white);
 }
 
 .site-nav ul {
@@ -141,18 +176,18 @@ a:hover {
 }
 
 .site-nav ul a {
-  color: var(--muted);
+  color: var(--msu-white);
   text-decoration: none;
 }
 
 .site-nav ul a:hover,
 .site-nav ul a[aria-current="page"] {
-  color: var(--text);
+  color: var(--msu-white);
 }
 
 .site-nav ul a[aria-current="page"] {
   text-decoration: underline;
-  text-decoration-color: var(--accent);
+  text-decoration-color: var(--msu-white);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.4em;
 }
@@ -162,6 +197,7 @@ a:hover {
 h1,
 h2,
 h3 {
+  color: var(--heading);
   line-height: 1.2;
   letter-spacing: -0.02em;
   text-wrap: balance;
@@ -280,7 +316,7 @@ main ul:has(> li > a[href^="#"]) li {
 main ul:has(> li > a[href^="#"]) a {
   display: inline-block;
   padding: 0.3rem 0.8rem;
-  background: var(--accent-soft);
+  background: var(--pill);
   border-radius: 999px;
   font-size: 0.9375rem;
   font-weight: 500;
@@ -288,7 +324,7 @@ main ul:has(> li > a[href^="#"]) a {
 }
 
 main ul:has(> li > a[href^="#"]) a:hover {
-  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  background: color-mix(in srgb, var(--link) 18%, transparent);
 }
 
 /* ---------- Numbered steps ("Getting Started") ---------- */
@@ -317,8 +353,8 @@ main ol > li::before {
   place-items: center;
   width: 1.65rem;
   height: 1.65rem;
-  background: var(--accent-soft);
-  color: var(--accent);
+  background: var(--accent);
+  color: var(--msu-white);
   border-radius: 50%;
   font-size: 0.875rem;
   font-weight: 700;
