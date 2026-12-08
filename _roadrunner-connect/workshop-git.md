@@ -12,7 +12,7 @@ Hosted by the Roadrunner Connect Club
 
 Git is a Version Control System
 
-| Think of it as a "save history" for your code.
+> Think of it as a "save history" for your code.
 
 1. Tracks every change made to your files over time
 2. Lets you revert to any previous state if something breaks

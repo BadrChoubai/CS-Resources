@@ -6,6 +6,7 @@ tech communities.
 
 **Sections**:
 
+- [Roadrunner Connect Club](#roadrunner-connect-club)
 - [Getting Started with Programming](#getting-started-with-programming)
 - [Recommended Books](#recommended-books)
 - [Recommended Podcasts](#recommended-podcasts)

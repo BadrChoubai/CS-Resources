@@ -6,7 +6,7 @@ Thanks for your interest in contributing! This document covers how the project w
 
 ## How the Site Works
 
-This repo contains a single `README.md` which serves as the index page of the site. It is rendered by [Jekyll](https://jekyllrb.com/) via GitHub Pages and published at [cs-resources.badrchoubai.dev](https://cs-resources.badrchoubai.dev).
+`README.md` serves as the index page of the site. It is rendered by [Jekyll](https://jekyllrb.com/) via GitHub Pages and published at [badrchoubai.github.io/CS-Resources](https://badrchoubai.github.io/CS-Resources/).
 
 Because `README.md` is the site's homepage, changes to it are immediately reflected on the live site after merging to `main`. Keep this in mind when editing.
 
@@ -35,7 +35,7 @@ Start the local development server:
 bundle exec jekyll serve --livereload
 ```
 
-The site will be available at `http://localhost:4000`. Changes to `README.md` or any file in `_layouts/` or `_includes/` will reload the browser automatically.
+The site will be available at `http://localhost:4000/CS-Resources/` (the path matches `baseurl` in `_config.yml`). Changes to `README.md` or any file in `_layouts/` or `_includes/` will reload the browser automatically.
 
 ### Project Structure
 
@@ -60,11 +60,11 @@ The site will be available at `http://localhost:4000`. Changes to `README.md` or
 
 ### Editing Content
 
-All site content lives in `README.md`. When editing:
+The homepage content lives in `README.md`; other pages live in collections (see below). When editing `README.md`:
 
 - Keep the list-based format for resources — avoid adding tables as they don't render well on mobile
 - Follow the existing structure: a bold category heading (`**Category**`) above a list of resources
-- Each resource should follow the pattern: `[**Title**](url) — Brief description.`
+- Each resource should follow the pattern: `[Title](url) — Brief description.` (book titles are bold: `[**Title**](url)`)
 
 ### Adding a New Collection
 
@@ -106,7 +106,7 @@ The explicit permalink is required because Jekyll would otherwise resolve `index
 
 The layout lives in `_layouts/default.html`. It uses [Pico CSS](https://picocss.com/) for styling. When editing the layout:
 
-- Keep the `<main class="container" id="content">` structure intact — the JS that handles table scrolling depends on `#content`
+- Keep the `<main class="container" id="content">` structure intact — the skip link targets `#content`
 - Reusable partials go in `_includes/` and can be pulled in with `{% include filename.html %}`
 
 ---
