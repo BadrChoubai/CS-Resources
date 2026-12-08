@@ -6,17 +6,10 @@ tech communities.
 
 **Sections**:
 
-- [Roadrunner Connect Club](#roadrunner-connect-club)
 - [Getting Started with Programming](#getting-started-with-programming)
 - [Recommended Books](#recommended-books)
 - [Recommended Podcasts](#recommended-podcasts)
-- [Local Tech Meetups (Front Range)](#local-tech-meetups-front-range)
-
-## Roadrunner Connect Club
-
-As the official student organization supporting the Roadrunner Connect app, Roadrunner Connect Club offers opportunities for members to participate in app development, lead promotional efforts, organize events like hackathons, and collaborate with campus partners.
-
-[Join them on RoadrunnerLink](https://roadrunnerlink.msudenver.edu/organization/rcc)
+- [Community](#community)
 
 ---
 
@@ -24,19 +17,21 @@ As the official student organization supporting the Roadrunner Connect app, Road
 
 1. **Introductory CS Courses**
    - [Harvard CS50](https://www.edx.org/cs50) — A well-known, beginner-friendly course covering computer science fundamentals.
+
+2. **Learning Your First Programming Language**
+   - [Exercism](https://exercism.org/) — An independent, community-funded platform for learning to write code in several languages.
+   - [Developer Roadmaps](https://roadmap.sh/) — Community-driven developer roadmaps to help guide your learning.
+
+3. **Working in the Terminal**
    - [The Missing Semester of Your CS Education (MIT)](https://missing.csail.mit.edu) — A course on essential developer tools not typically covered in traditional CS curriculums.
-
-2. **Version Control**
-   - [Git Documentation](https://git-scm.com/docs) — Official documentation to learn Git, a crucial tool for version control in software development.
-   - [Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github) — A Coursera course that provides a comprehensive guide to Git and GitHub, part of the Google IT Automation with Python series.
-
-3. **Understanding System Variables**
    - [PATH (variable)](<https://en.wikipedia.org/wiki/PATH_(variable)>) — Wikipedia article on the `$PATH` (macOS/Linux) or `%PATH%` (Windows) environment variable.
-
-4. **Installing Packages**
    - [Homebrew](https://docs.brew.sh/Manpage) — The `brew` command, a package manager for macOS.
    - [Advanced Packaging Tool (APT)](https://ubuntu.com/server/docs/package-management/) — The `apt` command, the package manager for Ubuntu.
    - [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/winget/) — The `winget` command, the package manager built into Windows 10 and 11.
+
+4. **Version Control**
+   - [Git Documentation](https://git-scm.com/docs) — Official documentation to learn Git, a crucial tool for version control in software development.
+   - [Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github) — A Coursera course that provides a comprehensive guide to Git and GitHub, part of the Google IT Automation with Python series.
 
 5. **Free Tools for Students**
    - [GitHub Student Developer Pack](https://education.github.com/pack) — Free access to
@@ -48,20 +43,24 @@ As the official student organization supporting the Roadrunner Connect app, Road
    - [AWS Educate](https://aws.amazon.com/education/awseducate/) — AWS credits and
      cloud learning paths for students.
 
-6. **Learning Your First Programming Language**
-   - [Exercism](https://exercism.org/) — An independent, community-funded platform for learning to write code in several languages.
-   - [Developer Roadmaps](https://roadmap.sh/) — Community-driven developer roadmaps to help guide your learning.
-
-7. **Building Your First Project**
+6. **Building Your First Project**
    - [Have a Fucking Website](https://www.otherstrangeness.com/2026/03/14/have-a-fucking-website/) — An article urging students to build and own a personal website as one of their first projects.
 
 ---
 
 ## Recommended Books
 
+**Learning How to Learn**
+
 - [**Pragmatic Thinking and Learning**](https://pragprog.com/titles/ahptl/pragmatic-thinking-and-learning/) — A guide to improving problem-solving and learning skills, delving into psychology, cognitive biases, and effective thinking techniques. Practical advice for developers on how to learn more effectively and adapt to challenges.
 - [**A Mind for Numbers**](https://barbaraoakley.com/books/a-mind-for-numbers/) — Explores techniques for mastering math and science, emphasizing focused and diffuse thinking. Practical strategies for problem-solving and memory retention, blending cognitive science insights with personal anecdotes.
+
+**Core Computer Science**
+
 - [**Operating Systems: Three Easy Pieces**](https://pages.cs.wisc.edu/~remzi/OSTEP/) — A comprehensive yet approachable introduction to operating systems fundamentals, covering processes, memory management, file systems, and concurrency.
+
+**Systems and Career**
+
 - [**Designing Data-Intensive Applications**](https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/) — Explores the architecture of modern data systems, tackling storage, processing, and retrieval in distributed systems. A deep dive into building scalable, resilient, and maintainable data-centric applications.
 - [**The Software Engineer's Guidebook**](https://www.engguidebook.com/) — Practical advice on navigating a career in software engineering, including communication, team collaboration, and managing complex projects.
 
@@ -71,12 +70,15 @@ As the official student organization supporting the Roadrunner Connect app, Road
 
 **Engineering and DevOps**
 
-- [Ship It!](https://changelog.com/shipit) — Covers building, deploying, and maintaining software at scale, with topics like DevOps, Kubernetes, and continuous delivery.
+- [Ship It!](https://changelog.com/shipit) — No longer in production, but the archive is still worth a listen. Covers building, deploying, and maintaining software at scale, with topics like DevOps, Kubernetes, and continuous delivery.
+- [Make it Work](https://podcasts.apple.com/us/podcast/make-it-work/id1734580507) — From Ship It! host Gerhard Lazu, covering CDNs, homelabs, CI/CD, and DevOps, with screen-sharing demos. New episodes come out irregularly.
 - [Google SRE Prodcast](https://sre.google/prodcast/) — Insights from Google's SRE experts on high-availability systems, performance optimization, and infrastructure scaling.
 
 **Programming Languages & Software Development**
 
-- [Go Time](https://changelog.com/gotime) — Dedicated to the Go programming language, covering its ecosystem, best practices, performance, and new developments.
+- [Go Time](https://changelog.com/gotime) — No longer in production, but the archive is still worth a listen. Dedicated to the Go programming language, covering its ecosystem, best practices, performance, and new developments.
+- [Fallthrough](https://fallthrough.fm/) — A technology podcast from the Go perspective, hosted by former Go Time host Ian Wester-Lopshire with Matthew Sanabria and Dylan Bourque.
+- [Cup o' Go](https://cupogo.dev/) — A weekly roundup of Go news in about twenty minutes, hosted by Jonathan Hall and Shay Nehmad.
 - [Software Engineering Daily](https://softwareengineeringdaily.com/) — Daily coverage of software engineering topics from cloud infrastructure to machine learning, with in-depth interviews from industry experts.
 
 **Technology, Systems, and Innovation**
@@ -90,7 +92,17 @@ As the official student organization supporting the Roadrunner Connect app, Road
 
 ---
 
-## Local Tech Meetups (Front Range)
+## Community
+
+### On Campus
+
+**Roadrunner Connect Club**
+
+As the official student organization supporting the Roadrunner Connect app, Roadrunner Connect Club offers opportunities for members to participate in app development, lead promotional efforts, organize events like hackathons, and collaborate with campus partners.
+
+[Join them on RoadrunnerLink](https://roadrunnerlink.msudenver.edu/organization/rcc)
+
+### Front Range Meetups
 
 **General Meetups**
 
